@@ -1,0 +1,16 @@
+---
+title: "A2SYDNEYPARSONS"
+vignette: >
+  %\VignetteIndexEntry{A2SYDNEYPARSONS}
+  %\VignetteEngine{quarto::html}
+  %\VignetteEncoding{UTF-8}
+knitr:
+  opts_chunk:
+    collapse: true
+    comment: '#>'
+---
+
+```{r}
+#| label: setup
+library(A2SYDNEYPARSONS)
+```
